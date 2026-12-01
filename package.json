@@ -1,5 +1,6 @@
 {
   "scripts": {
+    "build": "node scripts/build-rules.js",
     "test": "node tests/validate-rule-providers.js"
   }
 }
