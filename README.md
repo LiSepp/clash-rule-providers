@@ -5,7 +5,8 @@ Static Clash rule-provider files for separating node subscriptions from routing 
 ## URLs
 
 - `/rules/direct.yaml`: enterprise and China-direct rules.
-- `/rules/ai.yaml`: OpenAI, Gemini, Grok, Grok Bot, and Kiro (AWS Builder ID) rules.
+- `/rules/ai.yaml`: OpenAI, Grok, Grok Bot, Cursor, and Kiro (AWS Builder ID) rules.
+- `/rules/gemini.yaml`: Google Gemini and AI Studio rules.
 - `/rules/proxy.yaml`: common global/proxy rules.
 
 ## Clash Example

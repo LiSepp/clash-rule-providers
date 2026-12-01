@@ -37,6 +37,10 @@ for (const rule of [
   "DOMAIN,aistudio.google.com",
   "DOMAIN,generativelanguage.googleapis.com",
   "DOMAIN,cloudcode-pa.googleapis.com",
+]) {
+  assert.ok(!ai.includes(rule), `Unexpected Gemini rule in ai.yaml: ${rule}`);
+}
+for (const rule of [
   "DOMAIN-SUFFIX,grokusercontent.com",
   "DOMAIN-SUFFIX,grok.bot",
   "DOMAIN-SUFFIX,cursor.sh",
