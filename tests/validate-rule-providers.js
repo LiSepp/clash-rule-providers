@@ -19,6 +19,7 @@ function readProvider(name) {
 
 const direct = readProvider("direct");
 const ai = readProvider("ai");
+const gemini = readProvider("gemini");
 const proxy = readProvider("proxy");
 
 assert.ok(direct.indexOf("DOMAIN-KEYWORD,chinaunicom") < direct.indexOf("DOMAIN-SUFFIX,cn"));
@@ -48,11 +49,22 @@ assert.equal(new Set(ai).size, ai.length, "AI rules must be unique");
 assert.ok(ai.includes("DOMAIN-SUFFIX,x.ai"));
 assert.ok(ai.includes("DOMAIN-SUFFIX,grok.com"));
 
+assert.equal(new Set(gemini).size, gemini.length, "Gemini rules must be unique");
+for (const rule of [
+  "DOMAIN,ai.google.dev",
+  "DOMAIN,aistudio.google.com",
+  "DOMAIN,gemini.google.com",
+  "DOMAIN,generativelanguage.googleapis.com",
+  "DOMAIN,cloudcode-pa.googleapis.com",
+]) {
+  assert.ok(gemini.includes(rule), `Missing Gemini rule: ${rule}`);
+}
+
 assert.ok(proxy.includes("DOMAIN-SUFFIX,github.com"));
 assert.ok(proxy.includes("DOMAIN-SUFFIX,google.com"));
 assert.ok(proxy.includes("DOMAIN-SUFFIX,youtube.com"));
 
-for (const rule of [...direct, ...ai, ...proxy]) {
+for (const rule of [...direct, ...ai, ...gemini, ...proxy]) {
   assert.equal(rule.includes(",DIRECT"), false, `provider rule must not include policy: ${rule}`);
   assert.equal(rule.includes(",🤖"), false, `provider rule must not include policy group: ${rule}`);
 }

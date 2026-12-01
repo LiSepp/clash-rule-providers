@@ -1,0 +1,13 @@
+payload:
+  - DOMAIN,ai.google.dev
+  - DOMAIN,aistudio.google.com
+  - DOMAIN,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
+  - DOMAIN,cloudaicompanion.googleapis.com
+  - DOMAIN,cloudcode-pa.googleapis.com
+  - DOMAIN,gemini-api-docs-mcp.dev
+  - DOMAIN,gemini.google.com
+  - DOMAIN,gemini.gstatic.com
+  - DOMAIN,geminiweb-pa.clients6.google.com
+  - DOMAIN,generativelanguage.googleapis.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
